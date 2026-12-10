@@ -2,6 +2,16 @@
 
 This is a demo for car tracking in a road junction using YOLOv5 (https://docs.ultralytics.com) and view synthesis. 
 
+<table>
+  <tr>
+    <td align="center">
+      <p><strong>Sample run demo</strong></p>
+      <img src="./result/video_01_tracked_comp.gif" width="960" alt="Sample run demo">
+    </td>
+  </tr>
+</table>
+
+
 The instructions for creating this repository is available in the Documentation folder. 
 
 The demo is availabe on google colab:
